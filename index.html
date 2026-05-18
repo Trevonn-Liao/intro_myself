@@ -5,238 +5,311 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="廖群峰个人主页，后端开发工程师，展示 Java、SpringBoot、SpringCloud、Go、DevOps、Android 与开源项目经验。"
+      content="廖群峰的 3D 游戏化个人简历网站，展示后端开发方向、技术栈、实习经历、项目经验和联系方式。"
     />
-    <title>廖群峰 | 后端开发工程师</title>
+    <title>Introduction</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- 顶部导航栏：链接到各页面板块，适合 GitHub Pages 静态部署 -->
     <header class="site-header">
       <nav class="navbar container" aria-label="主导航">
         <a class="logo" href="#home" aria-label="回到首页">Trevonn<span>.</span></a>
-        <button class="menu-toggle" type="button" aria-label="打开导航菜单">
+        <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
         <ul class="nav-links">
-          <li><a href="#about">简介</a></li>
-          <li><a href="#experience">实习经历</a></li>
-          <li><a href="#skills">技术栈</a></li>
-          <li><a href="#projects">开源项目</a></li>
-          <li><a href="#direction">职业方向</a></li>
-          <li><a href="#contact">联系</a></li>
+          <li><a href="#about">基本信息</a></li>
+          <li><a href="#skills">技能树</a></li>
+          <li><a href="#experience">任务线</a></li>
+          <li><a href="#projects">项目经历</a></li>
+          <li><a href="#badges">成就</a></li>
+          <li><a href="#contact">联系方式</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
-      <!-- 个人主页头部昵称头像区：可替换头像文字或改为 img 标签 -->
       <section id="home" class="hero section reveal">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="orb orb-one"></span>
+          <span class="orb orb-two"></span>
+          <span class="grid-glow"></span>
+        </div>
+
         <div class="container hero-grid">
           <div class="hero-content">
-            <p class="eyebrow">Backend Developer</p>
-            <h1>Trevonn</h1>
+            <p class="eyebrow">Backend Developer Quest</p>
+            <h1>廖群峰</h1>
             <p class="type-line">
               <span id="typewriter" aria-live="polite"></span>
               <span class="cursor" aria-hidden="true">|</span>
             </p>
             <p class="hero-desc">
-              后端开发工程师，专注 Java 微服务、Go 服务端开发、自动化测评平台与 DevOps
-              工程落地。曾在世界五百强金融企业友邦保险 AIA 参与后端开发实习，
-              追求清晰架构、稳定交付和可持续演进的工程实践。
+              面向后端开发岗位，专注 Java 微服务、Go 服务端开发、数据库与缓存、AI Agent 应用和 DevOps
+              工程落地。喜欢把复杂问题拆成清晰模块，用可靠代码推进稳定交付。
             </p>
             <div class="hero-actions">
-              <a class="btn primary" href="#projects">查看开源项目</a>
-              <a class="btn secondary" href="#contact">联系我</a>
+              <a class="btn primary" href="#projects">项目经历</a>
+              <a class="btn secondary" href="#contact">联系方式</a>
+            </div>
+            <div class="hero-stats" aria-label="核心能力概览">
+              <span><strong>Java</strong> 微服务</span>
+              <span><strong>Go</strong> 服务端</span>
+              <span><strong>DevOps</strong> 实践</span>
             </div>
           </div>
 
-          <aside class="profile-card" aria-label="个人信息卡片">
-            <div class="avatar" aria-hidden="true">廖</div>
-            <h2>廖群峰</h2>
-            <p>后端开发工程师</p>
-            <div class="status">
-              <span></span>
-              Java / Go / DevOps
+          <aside class="world-stage" data-tilt-card aria-label="低多边形开发者浮岛场景">
+            <div class="sky-chip chip-one">API</div>
+            <div class="sky-chip chip-two">Redis</div>
+            <div class="sky-chip chip-three">CI/CD</div>
+            <div class="sky-chip chip-four">SpringAI</div>
+            <div class="sky-chip chip-five">RAG</div>
+            <div class="sky-chip chip-six">Agent</div>
+            <div class="sky-chip chip-seven">微服务</div>
+            <div class="sky-chip chip-eight">SpringBoot</div>
+            <div class="sky-chip chip-nine">Gin</div>
+            <div class="sky-chip chip-ten">Android</div>
+            <div class="island">
+              <div class="island-top">
+                <div class="terminal-block">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <code>go run service</code>
+                </div>
+                <div class="server-tower tower-left"></div>
+                <div class="server-tower tower-right"></div>
+                <div class="avatar-marker">峰</div>
+              </div>
+              <div class="island-base"></div>
             </div>
           </aside>
         </div>
       </section>
 
-      <!-- 个人职业简介：如需简历化，可继续替换为更具体经历 -->
       <section id="about" class="section reveal">
-        <div class="container two-column">
-          <div>
-            <p class="section-label">About</p>
-            <h2>个人职业简介</h2>
-          </div>
-          <div class="section-text">
-            <p>
-              我是廖群峰，一名以后端工程能力为核心的开发者，长期关注服务端架构、业务系统稳定性、工程效率和自动化交付。
-            </p>
-            <p>
-              技术实践覆盖 Java 微服务、Go Web 服务、Android 客户端开发与 DevOps
-              工程流程，曾实战搭建自动化测评平台，能够从需求拆解、系统设计、开发联调到部署运维形成完整闭环。
-            </p>
+        <div class="container section-heading">
+          <p class="section-label">About Me</p>
+          <h2>基本信息</h2>
+        </div>
+        <div class="container about-grid">
+          <article class="character-card glass-card" data-tilt-card>
+            <div class="avatar portrait" aria-hidden="true">峰</div>
+            <div>
+              <p class="panel-kicker">Player Profile</p>
+              <h3>廖群峰 / Trevonn</h3>
+              <p>后端开发求职者，偏工程实践型，关注系统稳定性、接口质量、数据链路和自动化交付。</p>
+            </div>
+          </article>
+          <div class="info-panels">
+            <button class="info-card glass-card modal-trigger" type="button" data-modal="education">
+              <span>学历</span>
+              <strong>全日制计算机硕士</strong>
+              <small>点击查看可替换字段</small>
+            </button>
+            <button class="info-card glass-card modal-trigger" type="button" data-modal="direction">
+              <span>求职方向</span>
+              <strong>后端开发工程师</strong>
+              <small>Java / Go / Agent 开发</small>
+            </button>
+            <button class="info-card glass-card modal-trigger" type="button" data-modal="core">
+              <span>核心能力</span>
+              <strong>接口开发、问题排查、CI/CD</strong>
+              <small>业务实现到部署验证闭环</small>
+            </button>
           </div>
         </div>
       </section>
 
-      <!-- 实习经历：可继续补充实习时间、团队、职责与成果数据 -->
-      <section id="experience" class="section alt-section reveal">
-        <div class="container two-column">
-          <div>
-            <p class="section-label">Experience</p>
-            <h2>实习经历</h2>
+      <section id="skills" class="section alt-section reveal">
+        <div class="container section-heading">
+          <p class="section-label">Skill Tree</p>
+          <h2>综合技能树</h2>
+        </div>
+        <div class="container skill-tree" aria-label="分级综合技能树">
+          <div class="tree-root">
+            <button class="skill-node root modal-trigger" type="button" data-modal="skill-backend">
+              综合开发能力
+            </button>
           </div>
-          <article class="experience-card">
-            <div class="experience-meta">
-              <span>世界五百强金融企业</span>
-              <strong>友邦保险 AIA</strong>
+          <div class="tree-branches">
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-language">
+                编程语言
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-java">Java</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-go">Go</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-framework">
+                框架
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-spring">Spring Boot</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-database">
+                数据库
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-mysql">MySQL</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-redis">Redis</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-middleware">
+                中间件
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-kafka">Kafka</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-rabbitmq">RabbitMQ</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-rocketmq">RocketMQ</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-ai">
+                AI / Agent
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-springai">Spring AI Alibaba</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-langchain4j">LangChain4j</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-rag">RAG</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-testdev">
+                测试开发
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-autotest">自动化测试</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-platform">测评平台</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-android">
+                Android
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-android-app">客户端开发</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-mobile-debug">移动端联调</button>
+              </div>
+            </section>
+            <section class="tree-branch">
+              <button class="skill-node category modal-trigger" type="button" data-modal="skill-devops">
+                工程化
+              </button>
+              <div class="tree-leaves">
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-docker">Docker</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-k8s">K8s</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-jenkins">Jenkins</button>
+                <button class="skill-node leaf modal-trigger" type="button" data-modal="skill-git">Git</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal">
+        <div class="container section-heading">
+          <p class="section-label">Experience Timeline</p>
+          <h2>实习任务线</h2>
+        </div>
+        <div class="container quest-timeline">
+          <button class="quest-node glass-card modal-trigger" type="button" data-modal="exp-aia">
+            <span class="quest-index">Quest 01</span>
+            <h3>友邦保险 AIA / 后端开发实习</h3>
+            <p>金融企业工程环境中的后端开发、接口联调、流程协作与问题排查。</p>
+          </button>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt-section reveal">
+        <div class="container section-heading">
+          <p class="section-label">Project Experience</p>
+          <h2>项目经历</h2>
+        </div>
+        <div class="container project-grid">
+          <article class="project-card glass-card modal-trigger" tabindex="0" role="button" data-modal="project-feed">
+            <div class="project-top">
+              <span>Project 01</span>
+              <a href="https://github.com/Trevonn-Liao/feed_system" target="_blank" rel="noopener" aria-label="打开 feed_system GitHub 仓库">GitHub</a>
             </div>
-            <h3>后端开发实习</h3>
-            <p>
-              曾入职友邦保险 AIA 参与后端开发实习，在金融企业工程环境中参与业务系统开发与协作，
-              积累了规范化研发流程、接口开发、问题排查和团队协同经验。
-            </p>
+            <h3>Go 语言实战项目 / feed_system</h3>
+            <p>围绕 Go 服务端工程结构、接口开发、模块拆分与业务流程实现的实战项目。</p>
+            <div class="tags">
+              <span>Go</span>
+              <span>Backend</span>
+              <span>Service</span>
+            </div>
+          </article>
+          <article class="project-card glass-card modal-trigger" tabindex="0" role="button" data-modal="project-test">
+            <div class="project-top">
+              <span>Project 02</span>
+              <a href="https://github.com/Trevonn-Liao/test_automation" target="_blank" rel="noopener" aria-label="打开 test_automation GitHub 仓库">GitHub</a>
+            </div>
+            <h3>自动化测试平台 / test_automation</h3>
+            <p>展示平台化建设、自动化任务、结果管理、测试验证和 DevOps 落地能力。</p>
+            <div class="tags">
+              <span>Automation</span>
+              <span>DevOps</span>
+              <span>Platform</span>
+            </div>
           </article>
         </div>
       </section>
 
-      <!-- 技术能力栈展示区：所有内容可按个人实际情况继续增删 -->
-      <section id="skills" class="section reveal">
-        <div class="container">
-          <p class="section-label">Skills</p>
-          <h2>技术能力栈</h2>
-          <div class="skill-grid">
-            <article class="skill-card">
-              <h3>Java 生态</h3>
-              <p>精通 Java、SpringBoot、SpringCloud，具备微服务接口设计、业务建模与工程化开发能力。</p>
-            </article>
-            <article class="skill-card">
-              <h3>Go 服务端</h3>
-              <p>具备 Go、Gin、Hertz 框架开发经验，能够构建清晰、轻量、可维护的服务端应用。</p>
-            </article>
-            <article class="skill-card">
-              <h3>Android 开发</h3>
-              <p>拥有 Android 开发经验，理解客户端交互、接口联调、数据展示与移动端问题排查。</p>
-            </article>
-            <article class="skill-card">
-              <h3>DevOps 实践</h3>
-              <p>具备成熟 DevOps 工程落地实践经验，熟悉自动化构建、部署流程与研发效率改进。</p>
-            </article>
-            <article class="skill-card">
-              <h3>平台建设</h3>
-              <p>实战搭建过自动化测评平台，关注任务调度、结果采集、报告展示和平台稳定性。</p>
-            </article>
-            <article class="skill-card">
-              <h3>工程协作</h3>
-              <p>熟悉 Git、接口文档、环境管理、问题定位和跨端协作，重视代码可读性与交付质量。</p>
-            </article>
-          </div>
+      <section id="badges" class="section reveal">
+        <div class="container section-heading">
+          <p class="section-label">Achievement Badges</p>
+          <h2>能力成就徽章</h2>
+        </div>
+        <div class="container badge-grid">
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-api">接口开发</button>
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-db">数据库设计</button>
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-cache">缓存优化</button>
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-test">测试验证</button>
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-cicd">CI/CD</button>
+          <button class="badge-card modal-trigger" type="button" data-modal="badge-debug">问题排查</button>
         </div>
       </section>
 
-      <!-- 开源项目展示卡片：固定嵌入两个 GitHub 项目链接 -->
-      <section id="projects" class="section reveal">
-        <div class="container">
-          <p class="section-label">Open Source</p>
-          <h2>开源项目展示</h2>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-top">
-                <span>01</span>
-                <a
-                  href="https://github.com/Trevonn-Liao/feed_system"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="打开 Go语言实战项目"
-                >↗</a>
-              </div>
-              <h3>Go语言实战项目</h3>
-              <p>
-                基于 Go 语言的服务端实战项目，适合展示 Go 工程结构、接口开发、业务模块拆分与后端实践能力。
-              </p>
-              <div class="tags">
-                <span>Go</span>
-                <span>Backend</span>
-                <span>Service</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-top">
-                <span>02</span>
-                <a
-                  href="https://github.com/Trevonn-Liao/test_automation"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="打开 自动化测试平台项目"
-                >↗</a>
-              </div>
-              <h3>自动化测试平台项目</h3>
-              <p>
-                自动化测评与测试平台实践项目，体现平台化建设、任务执行、结果管理和 DevOps
-                落地能力。
-              </p>
-              <div class="tags">
-                <span>Automation</span>
-                <span>DevOps</span>
-                <span>Platform</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- 个人职业方向 -->
-      <section id="direction" class="section alt-section reveal">
-        <div class="container direction-wrap">
-          <p class="section-label">Direction</p>
-          <h2>个人职业方向</h2>
-          <div class="direction-list">
-            <div class="direction-item">
-              <span>01</span>
-              <p>持续深耕 Java 微服务与分布式系统开发，提升复杂业务系统的架构设计与稳定性治理能力。</p>
-            </div>
-            <div class="direction-item">
-              <span>02</span>
-              <p>拓展 Go 高性能服务端实践，在轻量服务、网关、平台工具和工程效率方向沉淀更多项目经验。</p>
-            </div>
-            <div class="direction-item">
-              <span>03</span>
-              <p>结合自动化测试平台与 DevOps 流程，推动研发、测试、部署链路的自动化与可观测化。</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 社交 / GitHub 联系方式：邮箱等个人信息可继续修改 -->
-      <section id="contact" class="section reveal">
-        <div class="container contact-box">
+      <section id="contact" class="section contact-section reveal">
+        <div class="container contact-portal glass-card" data-tilt-card>
+          <div class="portal-ring" aria-hidden="true"></div>
           <p class="section-label">Contact</p>
-          <h2>社交 / GitHub 联系方式</h2>
-          <p>
-            欢迎通过 GitHub 查看我的开源项目，也可以通过邮箱与我联系。
-          </p>
+          <h2>联系方式</h2>
+          <p>如果你正在寻找一名重视工程质量、协作效率和长期成长的后端开发候选人，欢迎联系我。</p>
           <div class="contact-links">
-            <a href="https://github.com/Trevonn-Liao" target="_blank" rel="noopener">GitHub</a>
             <a href="mailto:trevonn@163.com">trevonn@163.com</a>
-            <a href="https://github.com/Trevonn-Liao/feed_system" target="_blank" rel="noopener">feed_system</a>
-            <a href="https://github.com/Trevonn-Liao/test_automation" target="_blank" rel="noopener">test_automation</a>
+            <a href="https://github.com/Trevonn-Liao" target="_blank" rel="noopener">GitHub</a>
+            <a href="tel:15850613171">手机号：15850613171</a>
+            <a href="weixin://">微信：deeppseek</a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- 页脚版权信息：昵称和年份可自动更新 -->
     <footer class="footer">
       <div class="container">
         <p>© <span id="year"></span> 廖群峰. All rights reserved.</p>
       </div>
     </footer>
+
+    <div class="modal" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel glass-card" role="document">
+        <button class="modal-close" type="button" aria-label="关闭详情" data-close-modal>×</button>
+        <p class="panel-kicker" id="modalKicker"></p>
+        <h3 id="modalTitle"></h3>
+        <div id="modalBody"></div>
+      </article>
+    </div>
 
     <script src="script.js"></script>
   </body>
